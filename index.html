@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhiyaa Ulhaq - Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    :root {
+      --dark-maroon: #2e1a1a;
+      --highlight: #f4c542;
+      --text-light: #e0e0e0;
+      --card-bg: #3c2323;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: var(--dark-maroon);
+      color: var(--text-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      width: 100%;
+      max-width: 1200px;
+    }
+
+    .sidebar {
+      flex: 1;
+      background-color: var(--card-bg);
+      padding: 2rem;
+      border-radius: 1rem;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 100px;
+      margin: 0 auto 1rem;
+      border-radius: 10px;
+    box-shadow: #2e1a1a;
+    }
+
+    .name {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .role {
+      background-color: #00000044;
+      display: inline-block;
+      padding: 0.3rem 0.8rem;
+      margin-top: 0.5rem;
+      border-radius: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .contact {
+      margin-top: 2rem;
+      text-align: left;
+    }
+
+    .contact div {
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .main-content {
+      flex: 2;
+      background-color: var(--card-bg);
+      padding: 2rem;
+      border-radius: 1rem;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .highlight-bar {
+      width: 40px;
+      height: 4px;
+      background-color: var(--highlight);
+      margin-bottom: 1rem;
+      border-radius: 2px;
+    }
+
+    .skills {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+
+    .skill-card {
+      background-color: #4d2d2d;
+      padding: 1rem;
+      border-radius: 1rem;
+      flex: 1 1 45%;
+      min-width: 200px;
+    }
+
+    .skill-card h4 {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      margin-top: 2rem;
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+
+    nav a.active {
+      color: var(--highlight);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <img src="asset/dhiyaa.jpg" alt="avatar" class="avatar">
+      <div class="name">Dhiyaa Ulhaq</div>
+      <div class="role">Student</div>
+
+      <div class="contact">
+        <div><i class="fas fa-phone"></i> <a href="https://wa.me/qr/DU3P4PTTFPC2G1"></a> 0813 1191 8652 </div>
+        <div><i class="fab fa-instagram"></i> <a href=""></a>@dhylh </div>
+        <div><i class="fab fa-linkedin"></i> Dhiyaa Ulhaq</div>
+        <div><i class="fas fa-map-marker-alt"></i> Depok, Indonesia</div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <div class="section-title">About Me</div>
+      <div class="highlight-bar"></div>
+      <p>
+        I'm Dhiyaa Ulhaq. 4th-semester Technology Information Student CCIT Faculty Engineering University Indonesia. I’m passionate about 
+      </p>
+      <p style="margin-top: 1rem;">
+        I have experience in web development and have participated in various academic and freelance projects.
+      </p>
+
+      <div class="section-title" style="margin-top: 2rem;">Specialist Skill</div>
+      <div class="skills">
+        <div class="skill-card">
+          <i class="fas fa-pencil-ruler fa-2x"></i>
+          <h4>UI/UX Designer</h4>
+          <p>Designing websites and apps using Figma with a focus on user experience.</p>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-code fa-2x"></i>
+          <h4>Front-End Developer</h4>
+          <p>Developing static and dynamic websites with modern web technologies.</p>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#" class="active">About</a>
+        <a href="#">Resume</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Blog</a>
+      </nav>
+    </div>
+  </div>
+</body>
+</html>
